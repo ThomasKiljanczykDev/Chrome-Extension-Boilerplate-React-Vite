@@ -5,7 +5,7 @@
  * @type {PrettierConfig & SortImportsConfig}
  */
 const prettierConfig = {
-    plugins: ['@prettier/plugin-oxc', '@ianvs/prettier-plugin-sort-imports'],
+    plugins: ['@ianvs/prettier-plugin-sort-imports'],
     // Code style
     semi: true,
     tabWidth: 4,
