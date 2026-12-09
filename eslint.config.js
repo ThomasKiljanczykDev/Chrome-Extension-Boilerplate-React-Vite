@@ -1,17 +1,18 @@
 // @ts-check
 import eslintConfigPrettier from 'eslint-config-prettier';
 import eslintPluginReactHooks from 'eslint-plugin-react-hooks';
+import { defineConfig } from 'eslint/config';
 import tseslint from 'typescript-eslint';
 
 import eslintReact from '@eslint-react/eslint-plugin';
 import eslint from '@eslint/js';
 
-export default tseslint.config(
+export default defineConfig(
     eslint.configs.recommended,
-    ...tseslint.configs.recommended,
+    tseslint.configs.recommended,
     {
         files: ['**/*.ts', '**/*.tsx'],
-        ...eslintReact.configs['recommended-typescript']
+        extends: [eslintReact.configs['recommended-typescript']]
     },
     eslintPluginReactHooks.configs.flat.recommended,
     eslintConfigPrettier,
