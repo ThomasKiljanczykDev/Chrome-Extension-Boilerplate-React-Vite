@@ -6,7 +6,7 @@ permissions:
     contents: read
 
 env:
-    NODE_VERSION: '24'
+    NODE_VERSION: '26'
 
 jobs:
     lint:
@@ -15,9 +15,8 @@ jobs:
         steps:
             - uses: actions/checkout@v7
 
-            # TODO: go back to `pnpm/setup@v2` once https://github.com/pnpm/setup/issues/47 is resolved
             - name: Setup pnpm and Node.js
-              uses: pnpm/setup@v2.1.0
+              uses: pnpm/setup@v3
               with:
                   runtime: node@${{ env.NODE_VERSION }}
                   cache: true
