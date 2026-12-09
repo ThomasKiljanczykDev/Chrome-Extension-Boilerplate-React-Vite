@@ -33,7 +33,7 @@ Please open up an issue to nudge me to keep the npm packages up-to-date.
 
 ### Procedures:
 
-1. Check if your [Node.js](https://nodejs.org/) version is **^20.19.0 || >=22.12.0**.
+1. Check if your [Node.js](https://nodejs.org/) version is **>=26**.
 2. Enable [pnpm](https://pnpm.io/) via Corepack: `corepack enable pnpm`. The pinned version comes from the
    `packageManager` field in `package.json`.
 3. Clone this repository.
